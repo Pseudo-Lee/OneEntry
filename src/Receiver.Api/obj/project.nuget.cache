@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "/bFXv04xMww=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\choko\\OneDrive\\Documents\\Projects\\OneEntry\\OneEntry\\src\\Receiver.Api\\Receiver.Api.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\choko\\.nuget\\packages\\microsoft.aspnetcore.openapi\\11.0.0-rc.3.26522.148\\microsoft.aspnetcore.openapi.11.0.0-rc.3.26522.148.nupkg.sha512",
+    "C:\\Users\\choko\\.nuget\\packages\\microsoft.openapi\\3.10.2\\microsoft.openapi.3.10.2.nupkg.sha512"
+  ],
+  "logs": []
+}
