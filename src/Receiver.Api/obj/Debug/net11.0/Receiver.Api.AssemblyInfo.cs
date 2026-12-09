@@ -10,10 +10,11 @@
 using System;
 using System.Reflection;
 
+[assembly: Microsoft.Extensions.Configuration.UserSecrets.UserSecretsIdAttribute("OneEntry-ReceiverApi")]
 [assembly: System.Reflection.AssemblyCompanyAttribute("Receiver.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c6446b526b0ef6e1f98713d09471906875407e7c")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b21376f51e94be2b0c6da5255f8576f003d5e686")]
 [assembly: System.Reflection.AssemblyProductAttribute("Receiver.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Receiver.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

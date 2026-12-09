@@ -5,7 +5,7 @@
 ### Has a signature header, expect 200
 POST  {{host}}/webhooks/sales
 Content-Type: application/json
-X-Signature: x1ryZTJWXRWVx7smsc4/SFf69hXYGzVRWO5W/349aUg=
+X-Signature: s0H5Qhnt76aemeE3vzopTnMYa/jVtlv4PXzZqs6DQcA=
 
 {"saleId":"2540","total":450.00}
 
