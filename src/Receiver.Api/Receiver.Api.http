@@ -1,11 +1,16 @@
-@Receiver.Api_HostAddress = http://localhost:5114
+//@Receiver.Api_HostAddress = http://localhost:5114
 
-GET {{Receiver.Api_HostAddress}}/openapi/v1.json
-Accept: application/json
+@host = http://localhost:5114
 
-###
+### Has a signature header, expect 200
+POST  {{host}}/webhooks/sales
+Content-Type: application/json
+X-Signature: x1ryZTJWXRWVx7smsc4/SFf69hXYGzVRWO5W/349aUg=
 
-GET {{Receiver.Api_HostAddress}}/weatherforecast/
-Accept: application/json
+{"saleId":"2540","total":450.00}
 
-###
+### No signature header, expect 401
+POST {{host}}/webhooks/sales
+Content-Type: application/json
+
+{"saleId":"123","total":450.00}

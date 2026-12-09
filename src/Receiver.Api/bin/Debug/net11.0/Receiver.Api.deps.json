@@ -8,7 +8,8 @@
     ".NETCoreApp,Version=v11.0": {
       "Receiver.Api/1.0.0": {
         "dependencies": {
-          "Microsoft.AspNetCore.OpenApi": "11.0.0-rc.3.26522.148"
+          "Microsoft.AspNetCore.OpenApi": "11.0.0-rc.3.26522.148",
+          "Npgsql": "9.0.5"
         },
         "runtime": {
           "Receiver.Api.dll": {}
@@ -34,6 +35,15 @@
             "localPath": "Microsoft.OpenApi.dll"
           }
         }
+      },
+      "Npgsql/9.0.5": {
+        "runtime": {
+          "lib/net8.0/Npgsql.dll": {
+            "assemblyVersion": "9.0.5.0",
+            "fileVersion": "9.0.5.0",
+            "localPath": "Npgsql.dll"
+          }
+        }
       }
     }
   },
@@ -56,6 +66,13 @@
       "sha512": "sha512-qzg4a3WmgQm28Azaporbnsu+KHA+vq5sgpQQFLiJgB06Rra2S+kzGAU7pzUB8/UIwZJCSCY2JEE/M5e0hQ2K8w==",
       "path": "microsoft.openapi/3.10.2",
       "hashPath": "microsoft.openapi.3.10.2.nupkg.sha512"
+    },
+    "Npgsql/9.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NRZkUlTUh06f7f14wriEoO+BrJcyw/agh3xozXLM3ii7C/08SyXqcI89EMfZJuHkOcfDU8W0enGcZ8RGNVOw0w==",
+      "path": "npgsql/9.0.5",
+      "hashPath": "npgsql.9.0.5.nupkg.sha512"
     }
   }
 }

@@ -45,3 +45,4 @@ C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\ob
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\obj\Debug\net11.0\Receiver.Api.pdb
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\obj\Debug\net11.0\Receiver.Api.genruntimeconfig.cache
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\obj\Debug\net11.0\ref\Receiver.Api.dll
+C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Debug\net11.0\Npgsql.dll

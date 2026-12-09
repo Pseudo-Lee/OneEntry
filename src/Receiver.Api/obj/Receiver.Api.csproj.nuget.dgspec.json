@@ -17,6 +17,7 @@
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
+          "C:\\Users\\choko\\OneDrive\\Documents\\Projects\\OneEntry\\OneEntry\\NuGet.Config",
           "C:\\Users\\choko\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
@@ -55,6 +56,10 @@
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[11.0.0-rc.3.26522.148, )"
+            },
+            "Npgsql": {
+              "target": "Package",
+              "version": "[9.0.5, )"
             }
           },
           "imports": [
