@@ -1,13 +1,13 @@
 //@Receiver.Api_HostAddress = http://localhost:5114
 
-@host = http://localhost:5114
+@host = https://dq79qxxva0.execute-api.us-east-1.amazonaws.com
 
 ### Has a signature header, expect 200
 POST  {{host}}/webhooks/sales
 Content-Type: application/json
 X-Signature: s0H5Qhnt76aemeE3vzopTnMYa/jVtlv4PXzZqs6DQcA=
 
-{"saleId":"2540","total":450.00}
+{"saleId":"5904","total":450.00}
 
 ### No signature header, expect 401
 POST {{host}}/webhooks/sales
