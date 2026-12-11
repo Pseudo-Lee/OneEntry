@@ -1,0 +1,23 @@
+# Build output
+bin/
+obj/
+
+# Visual Studio and local IDE files
+.vs/
+*.user
+*.suo
+
+# Local environment and secret files
+.env
+.env.*
+!.env.example
+secrets/
+*.pfx
+*.p12
+*.pem
+*.key
+
+# Local tooling and generated files
+*.log
+TestResults/
+

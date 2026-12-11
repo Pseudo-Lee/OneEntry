@@ -82,6 +82,19 @@ public class Function
                 await update.ExecuteNonQueryAsync();
             }
 
+            // Record the transition for audit and troubleshooting purposes.
+            await using (var history = new NpgsqlCommand("""
+                INSERT INTO event_history
+                    (sale_id, from_status, to_status, message, attempt_number)
+                VALUES
+                    (@sale_id, 'queued', 'processed',
+                     'Accounting entry created by SalesWorker.', 0);
+                """, connection, transaction))
+            {
+                history.Parameters.AddWithValue("sale_id", message.SaleId);
+                await history.ExecuteNonQueryAsync();
+            }
+
             await transaction.CommitAsync();
 
             context.Logger.LogInformation(

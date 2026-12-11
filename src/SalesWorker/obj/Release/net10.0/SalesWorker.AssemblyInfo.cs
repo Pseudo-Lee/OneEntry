@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SalesWorker")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c501f13d499d78dcb8a9e1bfb09a5341aff942d")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8d6fecdc79c3e1eb09ac8b27f707a41c72521465")]
 [assembly: System.Reflection.AssemblyProductAttribute("SalesWorker")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SalesWorker")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
