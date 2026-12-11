@@ -4,6 +4,9 @@ using Receiver.Api.Services;
 
 namespace Receiver.Api.Controllers;
 
+/// <summary>
+/// HTTP entry point for incoming sale webhooks.
+/// </summary>
 [ApiController]
 [Route("webhooks/sales")]
 public class SalesWebhookController : ControllerBase
@@ -22,6 +25,8 @@ public class SalesWebhookController : ControllerBase
     [HttpPost]
     public async Task<IActionResult> Receive(CancellationToken cancellationToken)
     {
+        // Read the body without deserializing it so HMAC verification can use
+        // the exact bytes received from the webhook sender.
         await using var body = new MemoryStream();
         await Request.Body.CopyToAsync(body, cancellationToken);
         var rawBody = body.ToArray();

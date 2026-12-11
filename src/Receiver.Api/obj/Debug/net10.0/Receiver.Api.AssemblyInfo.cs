@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Receiver.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f7478e2d1a0d977d0f1cf487af65a52c10ff0275")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+8c501f13d499d78dcb8a9e1bfb09a5341aff942d")]
 [assembly: System.Reflection.AssemblyProductAttribute("Receiver.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Receiver.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

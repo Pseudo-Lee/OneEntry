@@ -3,6 +3,9 @@ using System.Text;
 
 namespace Receiver.Api.Services;
 
+/// <summary>
+/// Verifies the Base64-encoded HMAC-SHA256 signature sent with a webhook.
+/// </summary>
 public sealed class HmacSignatureVerifier : ISignatureVerifier
 {
     private readonly byte[] _secret;
@@ -38,6 +41,8 @@ public sealed class HmacSignatureVerifier : ISignatureVerifier
             return false;
         }
 
+        // HMAC must be calculated over the original request bytes, not a
+        // re-serialized JSON object whose formatting could differ.
         using var hmac = new HMACSHA256(_secret);
         var expectedSignature = hmac.ComputeHash(rawBody.ToArray());
         return CryptographicOperations.FixedTimeEquals(

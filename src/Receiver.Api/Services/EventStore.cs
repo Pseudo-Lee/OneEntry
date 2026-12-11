@@ -3,6 +3,9 @@ using NpgsqlTypes;
 
 namespace Receiver.Api.Services;
 
+/// <summary>
+/// Persists webhook events and their processing status in Supabase PostgreSQL.
+/// </summary>
 public sealed class EventStore : IEventStore, IDisposable
 {
     private readonly NpgsqlDataSource _dataSource;
@@ -26,6 +29,7 @@ public sealed class EventStore : IEventStore, IDisposable
         string payload,
         CancellationToken cancellationToken = default)
     {
+        // ON CONFLICT makes retries safe when the same sale is delivered twice.
         const string sql = """
             INSERT INTO events (sale_id, status, payload)
             VALUES (@sale_id, 'received', @payload)
@@ -78,6 +82,7 @@ public sealed class EventStore : IEventStore, IDisposable
         string? lastError = null,
         CancellationToken cancellationToken = default)
     {
+        // Preserve the previous attempt count when no new count is supplied.
         const string sql = """
             UPDATE events
             SET status = @status,
