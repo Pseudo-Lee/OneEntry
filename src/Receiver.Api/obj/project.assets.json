@@ -132,6 +132,52 @@
           }
         }
       },
+      "AWSSDK.Core/4.1.3.1": {
+        "type": "package",
+        "dependencies": {
+          "AWSSDK.Extensions.Numerics": "[4.1.0, 5.0.0)",
+          "System.IO.Hashing": "11.0.0"
+        },
+        "compile": {
+          "lib/net10.0/AWSSDK.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/AWSSDK.Core.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "AWSSDK.Extensions.Numerics/4.1.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/AWSSDK.Extensions.Numerics.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/AWSSDK.Extensions.Numerics.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "AWSSDK.SQS/4.1.0.6": {
+        "type": "package",
+        "dependencies": {
+          "AWSSDK.Core": "[4.1.3.1, 5.0.0)"
+        },
+        "compile": {
+          "lib/net10.0/AWSSDK.SQS.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/AWSSDK.SQS.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.AspNetCore.OpenApi/10.0.0": {
         "type": "package",
         "dependencies": {
@@ -191,6 +237,22 @@
           "lib/net10.0/SnapshotRestore.Registry.dll": {
             "related": ".xml"
           }
+        }
+      },
+      "System.IO.Hashing/11.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/System.IO.Hashing.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/System.IO.Hashing.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net10.0/_._": {}
         }
       }
     },
@@ -325,6 +387,52 @@
           }
         }
       },
+      "AWSSDK.Core/4.1.3.1": {
+        "type": "package",
+        "dependencies": {
+          "AWSSDK.Extensions.Numerics": "[4.1.0, 5.0.0)",
+          "System.IO.Hashing": "11.0.0"
+        },
+        "compile": {
+          "lib/net10.0/AWSSDK.Core.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/AWSSDK.Core.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "AWSSDK.Extensions.Numerics/4.1.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/AWSSDK.Extensions.Numerics.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/AWSSDK.Extensions.Numerics.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "AWSSDK.SQS/4.1.0.6": {
+        "type": "package",
+        "dependencies": {
+          "AWSSDK.Core": "[4.1.3.1, 5.0.0)"
+        },
+        "compile": {
+          "lib/net10.0/AWSSDK.SQS.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/AWSSDK.SQS.dll": {
+            "related": ".xml"
+          }
+        }
+      },
       "Microsoft.AspNetCore.OpenApi/10.0.0": {
         "type": "package",
         "dependencies": {
@@ -384,6 +492,22 @@
           "lib/net10.0/SnapshotRestore.Registry.dll": {
             "related": ".xml"
           }
+        }
+      },
+      "System.IO.Hashing/11.0.0": {
+        "type": "package",
+        "compile": {
+          "lib/net10.0/System.IO.Hashing.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net10.0/System.IO.Hashing.dll": {
+            "related": ".xml"
+          }
+        },
+        "build": {
+          "buildTransitive/net10.0/_._": {}
         }
       }
     }
@@ -519,6 +643,82 @@
         "lib/net8.0/Amazon.Lambda.Serialization.SystemTextJson.xml"
       ]
     },
+    "AWSSDK.Core/4.1.3.1": {
+      "sha512": "gF3nG2BIMzR/5SHHEyRVjfJ5Gann5X9W69MqAxeJhpNioaLuhl9q54PjJviWcBMullaoYA8pfBAFy6CJfzUFSw==",
+      "type": "package",
+      "path": "awssdk.core/4.1.3.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "analyzers/dotnet/cs/AWSSDK.Core.CodeAnalysis.dll",
+        "analyzers/dotnet/cs/SharedAnalysisCode.dll",
+        "awssdk.core.4.1.3.1.nupkg.sha512",
+        "awssdk.core.nuspec",
+        "images/AWSLogo.png",
+        "lib/net10.0/AWSSDK.Core.dll",
+        "lib/net10.0/AWSSDK.Core.xml",
+        "lib/net11.0/AWSSDK.Core.dll",
+        "lib/net11.0/AWSSDK.Core.xml",
+        "lib/net472/AWSSDK.Core.dll",
+        "lib/net472/AWSSDK.Core.xml",
+        "lib/net8.0/AWSSDK.Core.dll",
+        "lib/net8.0/AWSSDK.Core.xml",
+        "lib/netstandard2.0/AWSSDK.Core.dll",
+        "lib/netstandard2.0/AWSSDK.Core.xml"
+      ]
+    },
+    "AWSSDK.Extensions.Numerics/4.1.0": {
+      "sha512": "hhoiXT1aUyVgIiQbQoqG3L1EEneqXDh2GKyH5izUlO6Rzi9GAAi8S6mlLiVwow23+EGg77zHjdmUi+ia3RSUTg==",
+      "type": "package",
+      "path": "awssdk.extensions.numerics/4.1.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "awssdk.extensions.numerics.4.1.0.nupkg.sha512",
+        "awssdk.extensions.numerics.nuspec",
+        "images/AWSLogo.png",
+        "lib/net10.0/AWSSDK.Extensions.Numerics.dll",
+        "lib/net10.0/AWSSDK.Extensions.Numerics.xml",
+        "lib/net11.0/AWSSDK.Extensions.Numerics.dll",
+        "lib/net11.0/AWSSDK.Extensions.Numerics.xml",
+        "lib/net472/AWSSDK.Extensions.Numerics.dll",
+        "lib/net472/AWSSDK.Extensions.Numerics.xml",
+        "lib/net8.0/AWSSDK.Extensions.Numerics.dll",
+        "lib/net8.0/AWSSDK.Extensions.Numerics.xml",
+        "lib/netstandard2.0/AWSSDK.Extensions.Numerics.dll",
+        "lib/netstandard2.0/AWSSDK.Extensions.Numerics.xml"
+      ]
+    },
+    "AWSSDK.SQS/4.1.0.6": {
+      "sha512": "uMTVMXYqHCVqQOPLhXYlASMbKrPDyonQOfLycn31U/Lv3sRRhI/XY7BTofrCCzEAZpo3UUISR4JujwcMUxP95A==",
+      "type": "package",
+      "path": "awssdk.sqs/4.1.0.6",
+      "hasTools": true,
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "analyzers/dotnet/cs/AWSSDK.SQS.CodeAnalysis.dll",
+        "analyzers/dotnet/cs/SharedAnalysisCode.dll",
+        "awssdk.sqs.4.1.0.6.nupkg.sha512",
+        "awssdk.sqs.nuspec",
+        "images/AWSLogo.png",
+        "lib/net10.0/AWSSDK.SQS.dll",
+        "lib/net10.0/AWSSDK.SQS.xml",
+        "lib/net11.0/AWSSDK.SQS.dll",
+        "lib/net11.0/AWSSDK.SQS.xml",
+        "lib/net472/AWSSDK.SQS.dll",
+        "lib/net472/AWSSDK.SQS.xml",
+        "lib/net8.0/AWSSDK.SQS.dll",
+        "lib/net8.0/AWSSDK.SQS.xml",
+        "lib/netstandard2.0/AWSSDK.SQS.dll",
+        "lib/netstandard2.0/AWSSDK.SQS.xml",
+        "nuget-readme.md",
+        "tools/install.ps1",
+        "tools/uninstall.ps1"
+      ]
+    },
     "Microsoft.AspNetCore.OpenApi/10.0.0": {
       "sha512": "0aqIF1t+sA2T62LIeMtXGSiaV7keGQaJnvwwmu+htQdjCaKYARfXAeqp4nHH9y2etpilyZ/tnQzZg4Ilmo/c4Q==",
       "type": "package",
@@ -589,10 +789,38 @@
         "snapshotrestore.registry.1.0.2.nupkg.sha512",
         "snapshotrestore.registry.nuspec"
       ]
+    },
+    "System.IO.Hashing/11.0.0": {
+      "sha512": "U+Bv2qCYt6eONi+arSP0QIp4uTO6os6uceBsqiAwruZ+Wo2HrRhO/0tj38M9URJtS+4DhAtT3ka2TGNFYsnhyQ==",
+      "type": "package",
+      "path": "system.io.hashing/11.0.0",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "Icon.png",
+        "PACKAGE.md",
+        "THIRD-PARTY-NOTICES.TXT",
+        "buildTransitive/net10.0/_._",
+        "buildTransitive/net461/System.IO.Hashing.targets",
+        "buildTransitive/net462/_._",
+        "buildTransitive/netcoreapp2.0/System.IO.Hashing.targets",
+        "lib/net10.0/System.IO.Hashing.dll",
+        "lib/net10.0/System.IO.Hashing.xml",
+        "lib/net11.0/System.IO.Hashing.dll",
+        "lib/net11.0/System.IO.Hashing.xml",
+        "lib/net462/System.IO.Hashing.dll",
+        "lib/net462/System.IO.Hashing.xml",
+        "lib/netstandard2.0/System.IO.Hashing.dll",
+        "lib/netstandard2.0/System.IO.Hashing.xml",
+        "system.io.hashing.11.0.0.nupkg.sha512",
+        "system.io.hashing.nuspec",
+        "useSharedDesignerContext.txt"
+      ]
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "AWSSDK.SQS >= 4.1.0.6",
       "Amazon.Lambda.AspNetCoreServer.Hosting >= 2.2.1",
       "Microsoft.AspNetCore.OpenApi >= 10.0.0",
       "Npgsql >= 9.0.5"
@@ -651,6 +879,10 @@
         "framework": "net10.0",
         "targetAlias": "net10.0",
         "dependencies": {
+          "AWSSDK.SQS": {
+            "target": "Package",
+            "version": "[4.1.0.6, )"
+          },
           "Amazon.Lambda.AspNetCoreServer.Hosting": {
             "target": "Package",
             "version": "[2.2.1, )"

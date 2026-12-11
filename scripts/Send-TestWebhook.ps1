@@ -28,7 +28,7 @@ try {
         -Uri "$HostAddress/webhooks/sales" `
         -ContentType "application/json" `
         -Headers @{ "X-Signature" = $signature } `
-        -Body $body `
+        -Body $bodyBytes `
         -ErrorAction Stop
 
     $response

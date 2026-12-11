@@ -9,6 +9,7 @@
     ".NETCoreApp,Version=v10.0/linux-x64": {
       "Receiver.Api/1.0.0": {
         "dependencies": {
+          "AWSSDK.SQS": "4.1.0.6",
           "Amazon.Lambda.AspNetCoreServer.Hosting": "2.2.1",
           "Microsoft.AspNetCore.OpenApi": "10.0.0",
           "Npgsql": "9.0.5"
@@ -112,6 +113,40 @@
           }
         }
       },
+      "AWSSDK.Core/4.1.3.1": {
+        "dependencies": {
+          "AWSSDK.Extensions.Numerics": "4.1.0",
+          "System.IO.Hashing": "11.0.0"
+        },
+        "runtime": {
+          "lib/net10.0/AWSSDK.Core.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.1.3.1",
+            "localPath": "AWSSDK.Core.dll"
+          }
+        }
+      },
+      "AWSSDK.Extensions.Numerics/4.1.0": {
+        "runtime": {
+          "lib/net10.0/AWSSDK.Extensions.Numerics.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.1.0.0",
+            "localPath": "AWSSDK.Extensions.Numerics.dll"
+          }
+        }
+      },
+      "AWSSDK.SQS/4.1.0.6": {
+        "dependencies": {
+          "AWSSDK.Core": "4.1.3.1"
+        },
+        "runtime": {
+          "lib/net10.0/AWSSDK.SQS.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.1.0.6",
+            "localPath": "AWSSDK.SQS.dll"
+          }
+        }
+      },
       "Microsoft.AspNetCore.OpenApi/10.0.0": {
         "dependencies": {
           "Microsoft.OpenApi": "2.0.0"
@@ -148,6 +183,15 @@
             "assemblyVersion": "1.0.2.0",
             "fileVersion": "1.0.2.0",
             "localPath": "SnapshotRestore.Registry.dll"
+          }
+        }
+      },
+      "System.IO.Hashing/11.0.0": {
+        "runtime": {
+          "lib/net10.0/System.IO.Hashing.dll": {
+            "assemblyVersion": "11.0.0.0",
+            "fileVersion": "11.0.26.53018",
+            "localPath": "System.IO.Hashing.dll"
           }
         }
       }
@@ -215,6 +259,27 @@
       "path": "amazon.lambda.serialization.systemtextjson/3.0.1",
       "hashPath": "amazon.lambda.serialization.systemtextjson.3.0.1.nupkg.sha512"
     },
+    "AWSSDK.Core/4.1.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-gF3nG2BIMzR/5SHHEyRVjfJ5Gann5X9W69MqAxeJhpNioaLuhl9q54PjJviWcBMullaoYA8pfBAFy6CJfzUFSw==",
+      "path": "awssdk.core/4.1.3.1",
+      "hashPath": "awssdk.core.4.1.3.1.nupkg.sha512"
+    },
+    "AWSSDK.Extensions.Numerics/4.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hhoiXT1aUyVgIiQbQoqG3L1EEneqXDh2GKyH5izUlO6Rzi9GAAi8S6mlLiVwow23+EGg77zHjdmUi+ia3RSUTg==",
+      "path": "awssdk.extensions.numerics/4.1.0",
+      "hashPath": "awssdk.extensions.numerics.4.1.0.nupkg.sha512"
+    },
+    "AWSSDK.SQS/4.1.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uMTVMXYqHCVqQOPLhXYlASMbKrPDyonQOfLycn31U/Lv3sRRhI/XY7BTofrCCzEAZpo3UUISR4JujwcMUxP95A==",
+      "path": "awssdk.sqs/4.1.0.6",
+      "hashPath": "awssdk.sqs.4.1.0.6.nupkg.sha512"
+    },
     "Microsoft.AspNetCore.OpenApi/10.0.0": {
       "type": "package",
       "serviceable": true,
@@ -242,6 +307,13 @@
       "sha512": "sha512-clcAZGAb8sbtIuynOPiZkpHLdSb3RGxHJjSPyecgRh55fFY0KynqA7GEtrVL/sAUgO9jvC0IMhPXBRcJuFWrAA==",
       "path": "snapshotrestore.registry/1.0.2",
       "hashPath": "snapshotrestore.registry.1.0.2.nupkg.sha512"
+    },
+    "System.IO.Hashing/11.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-U+Bv2qCYt6eONi+arSP0QIp4uTO6os6uceBsqiAwruZ+Wo2HrRhO/0tj38M9URJtS+4DhAtT3ka2TGNFYsnhyQ==",
+      "path": "system.io.hashing/11.0.0",
+      "hashPath": "system.io.hashing.11.0.0.nupkg.sha512"
     }
   }
 }

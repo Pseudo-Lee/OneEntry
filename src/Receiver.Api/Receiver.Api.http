@@ -13,4 +13,4 @@ X-Signature: s0H5Qhnt76aemeE3vzopTnMYa/jVtlv4PXzZqs6DQcA=
 POST {{host}}/webhooks/sales
 Content-Type: application/json
 
-{"saleId":"123","total":450.00}
+{"saleId":"8057","total":450.00}

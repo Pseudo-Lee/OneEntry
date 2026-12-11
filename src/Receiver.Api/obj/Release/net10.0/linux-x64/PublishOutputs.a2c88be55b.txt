@@ -13,7 +13,11 @@ C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bi
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\Amazon.Lambda.Logging.AspNetCore.dll
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\Amazon.Lambda.RuntimeSupport.dll
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\Amazon.Lambda.Serialization.SystemTextJson.dll
+C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\AWSSDK.Core.dll
+C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\AWSSDK.Extensions.Numerics.dll
+C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\AWSSDK.SQS.dll
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\Microsoft.AspNetCore.OpenApi.dll
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\Microsoft.OpenApi.dll
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\Npgsql.dll
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\SnapshotRestore.Registry.dll
+C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\publish\System.IO.Hashing.dll

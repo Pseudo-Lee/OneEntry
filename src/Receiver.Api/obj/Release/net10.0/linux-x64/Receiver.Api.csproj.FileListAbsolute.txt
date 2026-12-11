@@ -43,3 +43,7 @@ C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\ob
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\obj\Release\net10.0\linux-x64\Receiver.Api.pdb
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\obj\Release\net10.0\linux-x64\Receiver.Api.genruntimeconfig.cache
 C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\obj\Release\net10.0\linux-x64\ref\Receiver.Api.dll
+C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\linux-x64\AWSSDK.Core.dll
+C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\linux-x64\AWSSDK.Extensions.Numerics.dll
+C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\linux-x64\AWSSDK.SQS.dll
+C:\Users\choko\OneDrive\Documents\Projects\OneEntry\OneEntry\src\Receiver.Api\bin\Release\net10.0\linux-x64\System.IO.Hashing.dll
